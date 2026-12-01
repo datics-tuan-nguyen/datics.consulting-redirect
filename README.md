@@ -1,3 +1,3 @@
-# datics-consulting.com redirect
+# datics.consulting redirect
 
-GitHub Pages site that forwards every URL of datics-consulting.com and www.datics-consulting.com to https://datics.consulting (same path). Mail of datics-consulting.com is unaffected (MX at Microsoft 365).
+GitHub Pages site that forwards every URL of datics.consulting and www.datics.consulting to https://datics-consulting.com (same path). The domain datics.consulting is no longer used and expires on 2027-07-24; archive this repo then.
